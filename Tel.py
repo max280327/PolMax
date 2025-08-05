@@ -626,7 +626,7 @@ kolo=[4,8,9,7,5,8,8,9,4,4,7]
 # print(lake.keys())
 # print(lake.values())
 # print(lake.get('kuk'))
-
+print('maxim')
 
 
 
